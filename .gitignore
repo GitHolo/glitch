@@ -1,0 +1,8 @@
+# ignore everything in this folder (images, outputs, old test files, pycache, etc.)
+*
+
+# except the actual project files
+!.gitignore
+!README.md
+!glitch.py
+!glitch_gui.py
