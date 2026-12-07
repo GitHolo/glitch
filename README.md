@@ -4,6 +4,10 @@ this is a python script (plus a little tkinter gui) for destroying images withou
 
 it also stops overwriting your stuff. whenever `glitched_output.png` already exists, it moves the old one into `outputs/old0.png`, `old1.png`, etc. so you don't have to keep renaming files by hand.
 
+| before | after |
+| :---: | :---: |
+| ![before](assets/img_before.png) | ![after](assets/img_after.png) |
+
 ### setup
 
 **1. dependencies**
